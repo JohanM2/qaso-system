@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="t">Servicio logrado frente al inventario necesario · más arriba y a la izquierda es mejor</title>
+<desc id="d">Cada punto es una simulación con un nivel de servicio buscado (80 a 99 %). Eje horizontal: valor del inventario promedio en miles de libras; eje vertical: porcentaje de la demanda atendida. Motor (elección automática): 82,2 % con £302,3 mil, 84,5 % con £353,3 mil, 86,8 % con £418,6 mil, 89,5 % con £517,4 mil, 91,2 % con £604,4 mil, 92,8 % con £706,8 mil. Promedio móvil (ventana elegida): 83,5 % con £331,9 mil, 85,6 % con £387,4 mil, 87,9 % con £458,5 mil, 90,4 % con £565,8 mil, 92,1 % con £660,2 mil, 93,5 % con £771,2 mil.</desc>
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Servicio logrado frente al inventario necesario · más arriba y a la izquierda es mejor</text>
+<line x1="78" y1="269.71" x2="610" y2="269.71" stroke="#e1e0d9"/>
+<text x="70" y="273.71" font-size="12" fill="#898781" text-anchor="end">85</text>
+<line x1="78" y1="171.86" x2="610" y2="171.86" stroke="#e1e0d9"/>
+<text x="70" y="175.86" font-size="12" fill="#898781" text-anchor="end">90</text>
+<line x1="78" y1="74" x2="610" y2="74" stroke="#e1e0d9"/>
+<text x="70" y="78" font-size="12" fill="#898781" text-anchor="end">95</text>
+<text x="188.87" y="366" font-size="12" fill="#898781" text-anchor="middle">400</text>
+<text x="302.32" y="366" font-size="12" fill="#898781" text-anchor="middle">500</text>
+<text x="415.76" y="366" font-size="12" fill="#898781" text-anchor="middle">600</text>
+<text x="529.21" y="366" font-size="12" fill="#898781" text-anchor="middle">700</text>
+<line x1="78" y1="348" x2="610" y2="348" stroke="#c3c2b7"/>
+<text x="344" y="388" font-size="12" fill="#52514e" text-anchor="middle">Valor del inventario promedio (miles de libras)</text>
+<text x="78" y="62" font-size="12" fill="#52514e">Demanda atendida (%)</text>
+<path d="M78 323.83 L135.84 280.3 L210 235.24 L322.03 182.59 L420.79 147.55 L536.96 116.18" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78" cy="323.83" r="4.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text x="86" y="341.83" font-size="11" fill="#52514e">buscado 80,0 %</text>
+<circle cx="135.84" cy="280.3" r="4.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<circle cx="210" cy="235.24" r="4.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<circle cx="322.03" cy="182.59" r="4.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<text x="330.03" y="200.59" font-size="11" fill="#52514e">buscado 95,0 %</text>
+<circle cx="420.79" cy="147.55" r="4.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<circle cx="536.96" cy="116.18" r="4.5" fill="#2a78d6" stroke="#ffffff" stroke-width="2"/>
+<path d="M111.64 299.39 L174.59 257.13 L255.24 213.54 L376.93 163.55 L484.11 130.92 L610 102.47" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="111.64" cy="299.39" r="4.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="174.59" cy="257.13" r="4.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="255.24" cy="213.54" r="4.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="376.93" cy="163.55" r="4.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="484.11" cy="130.92" r="4.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<circle cx="610" cy="102.47" r="4.5" fill="#eb6834" stroke="#ffffff" stroke-width="2"/>
+<text x="610" y="90.47" font-size="12" font-weight="600" fill="#0b0b0b" text-anchor="middle">Promedio móvil</text>
+<text x="536.96" y="138.18" font-size="12" font-weight="600" fill="#0b0b0b" text-anchor="middle">Motor</text>
+<line x1="525.2" y1="52" x2="543.2" y2="52" stroke="#2a78d6" stroke-width="2.5" stroke-linecap="round"/><text x="551.2" y="56" font-size="13" fill="#52514e">Motor</text>
+<line x1="609.2" y1="52" x2="627.2" y2="52" stroke="#eb6834" stroke-width="2.5" stroke-linecap="round"/><text x="635.2" y="56" font-size="13" fill="#52514e">Promedio móvil</text>
+<text x="24" y="408" font-size="12" fill="#52514e">Online Retail II (UCI, CC BY 4.0) · 2.383 productos · 26 semanas de prueba desde 2011-06-06 · entrega 1 semana, revisión semanal</text>
+</svg>

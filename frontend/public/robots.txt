@@ -1,0 +1,5 @@
+# QASO SYSTEM · indicaciones para los buscadores
+# La API no tiene nada que indexar.
+User-agent: *
+Allow: /
+Disallow: /api/

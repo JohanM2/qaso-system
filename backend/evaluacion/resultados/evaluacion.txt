@@ -1,0 +1,135 @@
+QASO SYSTEM · Evaluación del pronóstico de demanda con datos reales
+==============================================================================
+Generado: 2026-11-29T18:17:26.716Z · cálculo: 20,5 s · Node.js v26.13.1 · 12 núcleos
+
+1. Datos
+  Fuente:   Online Retail II, UCI Machine Learning Repository (https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+  Cita:     Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D
+  Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Archivo:  online_retail_II.xlsx · SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980
+  Filas leídas: 1.067.371. Limpieza (en este orden):
+    −  22.523  Copias del 1 al 9 de diciembre de 2010 repetidas en la segunda hoja
+    −  11.812  Filas repetidas exactas
+    −   6.402  Ventas que después se anularon (emparejadas con su anulación)
+    −  19.110  Facturas de anulación (C) y de ajuste contable (A)
+    −   4.610  Códigos que no son productos (portes, comisiones, ajustes, vales, pruebas)
+    −   3.362  Cantidad menor o igual a 0 (ajustes de existencias)
+    −   2.565  Precio menor o igual a 0 (regalos y ajustes)
+    −  31.064  Ventas fuera de las semanas completas (primera y última semana incompletas)
+  Filas válidas: 965.923 ventas de 4.668 productos.
+  Semanas (lunes a domingo): 102 con ventas, del 2009-12-07 a la semana del 2011-11-28.
+  Semanas sin ninguna venta en la tienda (cierre de fin de año, se quitan de las series): 2009-12-28, 2010-12-27.
+
+2. Diseño de la evaluación
+  Prueba: las últimas 26 semanas, desde la del 2011-06-06.
+  Productos: al menos 52 semanas desde su primera venta hasta el inicio de la prueba y alguna venta
+  en las 13 semanas anteriores (seguían activos). Cumplen 2.383; se evaluaron 2.383.
+  Origen móvil: en cada semana de la prueba el motor se ejecuta de nuevo, completo, solo con lo vendido hasta
+  la semana anterior, y pronostica de 1 a 4 semanas. Dentro de cada ejecución, la elección del modelo usa las
+  últimas 13 semanas de la historia como validación (parámetros estimados sin ellas).
+  Línea base: promedio móvil con la ventana (4, 8 o 12 semanas) que mejor le fue en la misma validación.
+  Métricas por producto, promediadas sobre los productos. MAPE solo con las semanas con venta (no existe con 0);
+  WAPE = Σ|error| ÷ Σ venta de todos los productos; MASE = MAE ÷ error del pronóstico ingenuo en la historia.
+  Sesgo = promedio de (pronóstico − real): positivo = se pronosticó de más.
+
+3. Resultado principal: pronóstico a 1 semana
+  Método                              MAE     MAPE    WAPE  MASE medio  MASE mediana  Sesgo
+  ────────────────────────────────  ─────  ───────  ──────  ──────────  ────────────  ─────
+  Motor (elección automática)       21,07  169,9 %  69,9 %       0,885         0,553  -2,12
+  Promedio móvil (ventana elegida)  21,60  172,9 %  71,7 %       0,936         0,569  -1,38
+  Suavización exponencial simple    21,84  187,0 %  72,5 %       0,927         0,575  -0,31
+  Holt amortiguado                  21,48  178,8 %  71,3 %       0,923         0,566  -0,81
+  Croston-SBA                       23,15  204,7 %  76,8 %       0,985         0,652  -0,78
+  TSB                               21,57  191,1 %  71,6 %       0,906         0,583  -0,86
+  Promedio móvil de 4 semanas       21,94  171,3 %  72,8 %       0,929         0,563  -1,34
+  Promedio móvil de 8 semanas       21,49  168,1 %  71,3 %       0,924         0,556  -2,11
+  Promedio móvil de 12 semanas      21,66  167,0 %  71,9 %       0,935         0,565  -2,64
+
+  Motor frente al promedio móvil (1 semana): MAE -2,4 %, WAPE -2,4 %,
+  MASE medio -5,5 %, MAPE -1,7 % (negativo = el motor se equivoca menos).
+
+4. Todos los horizontes juntos (1 a 4 semanas)
+  Método                              MAE     MAPE    WAPE  MASE medio  MASE mediana  Sesgo
+  ────────────────────────────────  ─────  ───────  ──────  ──────────  ────────────  ─────
+  Motor (elección automática)       21,73  175,6 %  71,9 %       0,917         0,574  -2,61
+  Promedio móvil (ventana elegida)  22,19  176,7 %  73,4 %       0,967         0,581  -2,00
+  Suavización exponencial simple    22,45  191,2 %  74,3 %       0,956         0,591  -0,86
+  Holt amortiguado                  22,14  183,9 %  73,2 %       0,961         0,583  -1,24
+  Croston-SBA                       23,73  208,5 %  78,5 %       1,009         0,661  -1,23
+  TSB                               22,22  195,3 %  73,5 %       0,935         0,592  -1,36
+  Promedio móvil de 4 semanas       22,53  177,0 %  74,5 %       0,963         0,578  -2,02
+  Promedio móvil de 8 semanas       22,09  171,2 %  73,1 %       0,953         0,570  -2,66
+  Promedio móvil de 12 semanas      22,22  171,2 %  73,5 %       0,961         0,584  -3,10
+
+  Por horizonte, motor (M) y promedio móvil (PM):
+  Semanas  MAE M  MAE PM   MAPE M  MAPE PM  WAPE M  WAPE PM  MASE M  MASE PM
+  ───────  ─────  ──────  ───────  ───────  ──────  ───────  ──────  ───────
+  1        21,07   21,60  169,9 %  172,9 %  69,9 %   71,7 %   0,885    0,936
+  2        21,49   21,95  176,2 %  175,6 %  71,4 %   73,0 %   0,902    0,952
+  3        21,98   22,44  178,7 %  178,9 %  72,8 %   74,3 %   0,931    0,981
+  4        22,49   22,88  179,6 %  179,3 %  73,6 %   74,9 %   0,956    1,004
+
+5. Por tipo de demanda (clasificación de Syntetos y Boylan con la historia anterior a la prueba; todos los horizontes)
+  Tipo          Productos  MASE M  MASE PM  WAPE M  WAPE PM   MAPE M  MAPE PM
+  ────────────  ─────────  ──────  ───────  ──────  ───────  ───────  ───────
+  Suave                96   0,799    0,819  48,6 %   49,6 %  130,3 %  133,3 %
+  Errática            889   0,695    0,711  70,7 %   72,3 %  220,4 %  215,2 %
+  Intermitente        190   1,475    1,759  85,4 %   86,6 %   85,5 %   86,8 %
+  Irregular         1.208   1,003    1,043  99,1 %  101,0 %  157,1 %  163,3 %
+
+6. ¿La diferencia es estadísticamente significativa? Prueba de Wilcoxon de rangos con signo, pareada por producto
+   (error de cada producto con el motor contra su error con el promedio móvil; todos los horizontes; α = 0,05)
+  MAE: el motor tuvo menor error en 1.293 productos, igual en 8 y mayor en 1.082.
+    n = 2.375, W+ = 1.240.424, W− = 1.581.076, z = -5,096, p = < 0,0001, efecto r = 0,105, mediana de la diferencia = -0,0244.
+    Significativa: el motor se equivoca menos que el promedio móvil.
+  MASE: el motor tuvo menor error en 1.293 productos, igual en 8 y mayor en 1.082.
+    n = 2.375, W+ = 1.192.435, W− = 1.629.065, z = -6,532, p = < 0,0001, efecto r = 0,134, mediana de la diferencia = -0,0038.
+    Significativa: el motor se equivoca menos que el promedio móvil.
+
+7. Modelos que eligió el motor (todas las semanas de prueba de todos los productos)
+  Tipo          Suavización exponencial simple  Holt con tendencia amortiguada  Croston-SBA     TSB
+  ────────────  ──────────────────────────────  ──────────────────────────────  ───────────  ──────
+  Suave                                 22,2 %                          23,4 %       37,0 %  17,4 %
+  Errática                              19,7 %                          32,4 %       32,0 %  15,8 %
+  Intermitente                          18,2 %                          40,6 %       26,5 %  14,7 %
+  Irregular                             19,9 %                          40,2 %       20,5 %  19,4 %
+
+8. Simulación del inventario en las semanas de prueba
+  Política de revisión periódica: se revisa cada 1 semana y el proveedor entrega en 1 (supuesto). En cada revisión se
+  pide hasta el objetivo = demanda pronosticada en 2 semanas + z × σ × √2. Lo que falta se pierde (venta perdida).
+  Servicio = demanda atendida ÷ demanda (fill rate). Inventario = Σ (stock promedio × precio mediano), en libras.
+  a) σ = desviación de los errores de un paso dentro de la muestra (diseño definido antes de la evaluación):
+  Nivel buscado  Servicio M  Servicio PM  Semanas con faltante M     PM  Inventario M  Inventario PM  Diferencia
+  ─────────────  ──────────  ───────────  ──────────────────────  ─────  ────────────  ─────────────  ──────────
+  90,0 %             86,8 %       87,9 %                   5,9 %  5,3 %     £ 418.622      £ 458.502      -8,7 %
+  95,0 %             89,5 %       90,4 %                   4,6 %  4,0 %     £ 517.381      £ 565.770      -8,6 %
+  98,0 %             91,7 %       92,5 %                   3,5 %  3,0 %     £ 630.537      £ 688.556      -8,4 %
+  99,0 %             92,8 %       93,5 %                   2,9 %  2,5 %     £ 706.831      £ 771.217      -8,3 %
+
+  b) Análisis de sensibilidad definido DESPUÉS de ver (a): σ = la mayor entre la de la muestra y la de los errores
+     de la validación (fuera de la muestra). Usa los mismos datos de prueba, así que no es una prueba independiente:
+  Nivel buscado  Servicio M  Servicio PM  Semanas con faltante M     PM  Inventario M  Inventario PM  Diferencia
+  ─────────────  ──────────  ───────────  ──────────────────────  ─────  ────────────  ─────────────  ──────────
+  90,0 %             88,1 %       89,0 %                   5,4 %  4,9 %     £ 465.119      £ 504.658      -7,8 %
+  95,0 %             90,8 %       91,5 %                   4,0 %  3,6 %     £ 578.737      £ 626.486      -7,6 %
+  98,0 %             93,0 %       93,6 %                   2,9 %  2,6 %     £ 709.309      £ 766.261      -7,4 %
+  99,0 %             94,1 %       94,5 %                   2,4 %  2,1 %     £ 797.549      £ 860.543      -7,3 %
+
+  c) A igual servicio (con σ como en a): inventario que necesitaría el promedio móvil para atender la misma
+     fracción de la demanda que el motor, leído en su curva (interpolación lineal entre niveles simulados):
+  Nivel buscado  Servicio del motor  Inventario motor  Inventario PM a igual servicio  Diferencia
+  ─────────────  ──────────────────  ────────────────  ──────────────────────────────  ──────────
+  90,0 %                     86,8 %         £ 418.622                       £ 423.108      -1,1 %
+  95,0 %                     89,5 %         £ 517.381                       £ 524.911      -1,4 %
+  98,0 %                     91,7 %         £ 630.537                       £ 638.044      -1,2 %
+  99,0 %                     92,8 %         £ 706.831                       £ 715.564      -1,2 %
+
+  Curva completa en grafica_servicio_inventario.svg y resumen.json.
+
+9. Limitaciones
+  - Un solo negocio (tienda en línea de regalos del Reino Unido, muchos clientes mayoristas); otros negocios pueden diferir.
+  - No se modela la estacionalidad anual: hay 2 años de datos y la prueba cae en la temporada de fin de año.
+  - El tiempo de entrega de la simulación (1 semana) es un supuesto: el conjunto no trae datos de compras.
+  - El stock de seguridad supone errores normales e independientes entre semanas; con demanda irregular eso
+    subestima el riesgo (ver el nivel de servicio logrado frente al buscado en la sección 8).
+  - Las ventas registradas son la demanda atendida: cuando la tienda no tuvo stock, la demanda real pudo ser mayor.

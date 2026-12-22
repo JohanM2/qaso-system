@@ -1,0 +1,25 @@
+{
+  "name": "qaso-db",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QASO SYSTEM: migraciones, datos de prueba y pruebas del modelo de datos",
+  "type": "commonjs",
+  "scripts": {
+    "servidor:configurar": "node servidor/configurar_servidor.js",
+    "migrar": "node migrar.js",
+    "semillas:generar": "node semillas/generar_datos_prueba.js",
+    "semillas:cargar": "node migrar.js --semillas",
+    "reiniciar": "node migrar.js --reiniciar --semillas",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

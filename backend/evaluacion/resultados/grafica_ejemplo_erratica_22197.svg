@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="t">Ejemplo (errática): 22197 SMALL POPCORN HOLDER</title>
+<desc id="d">Ventas semanales reales del producto 22197 y pronósticos a 1 semana del motor y del promedio móvil durante la prueba.</desc>
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Ejemplo (errática): 22197 SMALL POPCORN HOLDER</text>
+<rect x="344" y="74" width="271.22" height="274" fill="#f0efec"/>
+<text x="350" y="90" font-size="12" fill="#52514e">Prueba</text>
+<line x1="78" y1="348" x2="610" y2="348" stroke="#e1e0d9"/>
+<text x="70" y="352" font-size="12" fill="#898781" text-anchor="end">0</text>
+<line x1="78" y1="290.8" x2="610" y2="290.8" stroke="#e1e0d9"/>
+<text x="70" y="294.8" font-size="12" fill="#898781" text-anchor="end">1.000</text>
+<line x1="78" y1="233.6" x2="610" y2="233.6" stroke="#e1e0d9"/>
+<text x="70" y="237.6" font-size="12" fill="#898781" text-anchor="end">2.000</text>
+<line x1="78" y1="176.4" x2="610" y2="176.4" stroke="#e1e0d9"/>
+<text x="70" y="180.4" font-size="12" fill="#898781" text-anchor="end">3.000</text>
+<line x1="78" y1="119.19" x2="610" y2="119.19" stroke="#e1e0d9"/>
+<text x="70" y="123.19" font-size="12" fill="#898781" text-anchor="end">4.000</text>
+<text x="78" y="366" font-size="12" fill="#898781" text-anchor="middle">2010-11</text>
+<text x="213.61" y="366" font-size="12" fill="#898781" text-anchor="middle">2011-03</text>
+<text x="349.22" y="366" font-size="12" fill="#898781" text-anchor="middle">2011-06</text>
+<text x="484.82" y="366" font-size="12" fill="#898781" text-anchor="middle">2011-09</text>
+<text x="610" y="366" font-size="12" fill="#898781" text-anchor="middle">2011-11</text>
+<line x1="78" y1="348" x2="610" y2="348" stroke="#c3c2b7"/>
+<text x="344" y="388" font-size="12" fill="#52514e" text-anchor="middle">Semana (lunes)</text>
+<text x="78" y="62" font-size="12" fill="#52514e">Unidades por semana</text>
+<path d="M78 308.93 L88.43 290.11 L98.86 291.94 L109.29 333.59 L119.73 302.41 L130.16 328.32 L140.59 333.07 L151.02 327.92 L161.45 341.88 L171.88 334.33 L182.31 288.63 L192.75 272.95 L203.18 326.84 L213.61 303.44 L224.04 314.65 L234.47 334.44 L244.9 289.08 L255.33 315.74 L265.76 303.15 L276.2 334.73 L286.63 330.27 L297.06 326.72 L307.49 326.55 L317.92 273.75 L328.35 87.05 L338.78 317.51 L349.22 324.55 L359.65 323 L370.08 328.27 L380.51 323.4 L390.94 311.62 L401.37 339.02 L411.8 312.48 L422.24 323.06 L432.67 223.42 L443.1 248.76 L453.53 318.37 L463.96 300.75 L474.39 293.32 L484.82 318.48 L495.25 315.4 L505.69 308.99 L516.12 252.19 L526.55 300.24 L536.98 297.43 L547.41 281.42 L557.84 189.5 L568.27 281.93 L578.71 124.91 L589.14 168.27 L599.57 190.41 L610 160.89" fill="none" stroke="#52514e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349.22 277.27 L359.65 292.51 L370.08 302.78 L380.51 311.32 L390.94 316.05 L401.37 316.36 L411.8 323.56 L422.24 321.83 L432.67 323.32 L443.1 301.73 L453.53 293.12 L463.96 298.76 L474.39 300.11 L484.82 299.84 L495.25 304.16 L505.69 307.06 L516.12 308.23 L526.55 298.93 L536.98 295.89 L547.41 296.13 L557.84 293.92 L568.27 278.26 L578.71 278.81 L589.14 244.14 L599.57 207.41 L610 202.31" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349.22 296.14 L359.65 296.96 L370.08 296.01 L380.51 299.27 L390.94 299.91 L401.37 300.62 L411.8 300.98 L422.24 299.49 L432.67 299.19 L443.1 290.59 L453.53 288.51 L463.96 307.79 L474.39 306.39 L484.82 303.79 L495.25 303.41 L505.69 302.34 L516.12 301.14 L526.55 296.19 L536.98 292.95 L547.41 291.7 L557.84 288.23 L568.27 285.4 L578.71 288.17 L589.14 272.05 L599.57 261.01 L610 191.38" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="620" y="164.89" font-size="12" font-weight="600" fill="#0b0b0b" text-anchor="start">Venta real</text>
+<text x="620" y="195.38" font-size="12" font-weight="600" fill="#0b0b0b" text-anchor="start">Promedio móvil</text>
+<text x="620" y="210.38" font-size="12" font-weight="600" fill="#0b0b0b" text-anchor="start">Motor</text>
+<line x1="405.2" y1="52" x2="423.2" y2="52" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/><text x="431.2" y="56" font-size="13" fill="#52514e">Venta real</text>
+<line x1="525.2" y1="52" x2="543.2" y2="52" stroke="#2a78d6" stroke-width="2.5" stroke-linecap="round"/><text x="551.2" y="56" font-size="13" fill="#52514e">Motor</text>
+<line x1="609.2" y1="52" x2="627.2" y2="52" stroke="#eb6834" stroke-width="2.5" stroke-linecap="round"/><text x="635.2" y="56" font-size="13" fill="#52514e">Promedio móvil</text>
+<text x="24" y="408" font-size="12" fill="#52514e">Online Retail II (UCI, CC BY 4.0) · pronóstico a 1 semana, hecho cada semana con lo vendido hasta la anterior</text>
+</svg>

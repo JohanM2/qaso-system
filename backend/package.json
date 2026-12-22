@@ -1,0 +1,56 @@
+{
+  "name": "qaso-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QASO SYSTEM: API REST de gestión de inventario",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/servidor.ts",
+    "inicio": "node dist/src/servidor.js",
+    "compilar": "tsc -p tsconfig.json",
+    "revisar-tipos": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "cobertura": "vitest run --coverage",
+    "usuarios:prueba": "tsx scripts/usuarios_prueba.ts",
+    "admin:crear": "tsx scripts/crear_admin.ts",
+    "plataforma:crear": "tsx scripts/crear_plataforma.ts",
+    "respaldo:restaurar": "tsx scripts/restaurar_respaldo.ts",
+    "respaldo:crear": "tsx scripts/crear_respaldo.ts",
+    "prod:admin:crear": "node dist/scripts/crear_admin.js",
+    "prod:plataforma:crear": "node dist/scripts/crear_plataforma.js",
+    "prod:respaldo:crear": "node dist/scripts/crear_respaldo.js",
+    "prod:respaldo:restaurar": "node dist/scripts/restaurar_respaldo.js",
+    "demo": "tsx scripts/servidor_e2e.ts --semillas",
+    "prediccion:preparar": "tsx evaluacion/preparar_datos.ts",
+    "prediccion:evaluar": "tsx evaluacion/evaluar.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "argon2": "^0.45.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "mysql2": "^3.24.6",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/qrcode": "^1.5.6",
+    "@types/supertest": "^7.2.1",
+    "@types/swagger-ui-express": "^4.1.8",
+    "@vitest/coverage-v8": "^5.1.2",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

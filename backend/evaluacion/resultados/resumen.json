@@ -1,0 +1,1194 @@
+{
+  "generado": "2026-11-29T18:17:26.716Z",
+  "segundos": 20.517,
+  "datos": {
+    "fuente": "Online Retail II, UCI Machine Learning Repository (https://archive.ics.uci.edu/dataset/502/online+retail+ii)",
+    "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "cita": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D",
+    "archivo": "online_retail_II.xlsx",
+    "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+    "filasLeidas": 1067371,
+    "filasValidas": 965923,
+    "reglas": [
+      {
+        "clave": "solape",
+        "descripcion": "Copias del 1 al 9 de diciembre de 2010 repetidas en la segunda hoja",
+        "lineas": 22523
+      },
+      {
+        "clave": "repetidas",
+        "descripcion": "Filas repetidas exactas",
+        "lineas": 11812
+      },
+      {
+        "clave": "ventas_anuladas",
+        "descripcion": "Ventas que después se anularon (emparejadas con su anulación)",
+        "lineas": 6402
+      },
+      {
+        "clave": "anulaciones",
+        "descripcion": "Facturas de anulación (C) y de ajuste contable (A)",
+        "lineas": 19110
+      },
+      {
+        "clave": "codigos",
+        "descripcion": "Códigos que no son productos (portes, comisiones, ajustes, vales, pruebas)",
+        "lineas": 4610
+      },
+      {
+        "clave": "cantidad",
+        "descripcion": "Cantidad menor o igual a 0 (ajustes de existencias)",
+        "lineas": 3362
+      },
+      {
+        "clave": "precio",
+        "descripcion": "Precio menor o igual a 0 (regalos y ajustes)",
+        "lineas": 2565
+      },
+      {
+        "clave": "fuera",
+        "descripcion": "Ventas fuera de las semanas completas (primera y última semana incompletas)",
+        "lineas": 31064
+      }
+    ],
+    "anulacionesSinPareja": 12701,
+    "productos": 4668,
+    "primeraSemana": "2009-12-07",
+    "ultimaSemana": "2011-11-28",
+    "semanasAbiertas": 102,
+    "cerradas": [
+      "2009-12-28",
+      "2010-12-27"
+    ]
+  },
+  "diseno": {
+    "inicioPrueba": "2011-06-06",
+    "semanasPrueba": 26,
+    "historiaMinima": 52,
+    "semanasActividad": 13,
+    "horizonte": 4,
+    "semanasValidacion": 13,
+    "minimoSemanas": 8,
+    "productosElegibles": 2383,
+    "productosEvaluados": 2383,
+    "muestra": null,
+    "semanasEntrega": 1,
+    "semanasRevision": 1
+  },
+  "metodos": {
+    "MOTOR": {
+      "h1": {
+        "metodo": "MOTOR",
+        "productos": 2383,
+        "mae": 21.069946595808567,
+        "mape": 169.94598644731093,
+        "productosMape": 2150,
+        "wape": 69.92632429353837,
+        "mase": 0.8849037355727173,
+        "maseMediana": 0.5525129023918776,
+        "productosMase": 2383,
+        "sesgo": -2.1192142393321833
+      },
+      "porHorizonte": [
+        {
+          "metodo": "MOTOR",
+          "productos": 2383,
+          "mae": 21.069946595808567,
+          "mape": 169.94598644731093,
+          "productosMape": 2150,
+          "wape": 69.92632429353837,
+          "mase": 0.8849037355727173,
+          "maseMediana": 0.5525129023918776,
+          "productosMase": 2383,
+          "sesgo": -2.1192142393321833
+        },
+        {
+          "metodo": "MOTOR",
+          "productos": 2383,
+          "mae": 21.488539325982593,
+          "mape": 176.24615955286026,
+          "productosMape": 2138,
+          "wape": 71.41146307376529,
+          "mase": 0.9018061044062659,
+          "maseMediana": 0.5651452653763546,
+          "productosMase": 2383,
+          "sesgo": -2.3364616502426356
+        },
+        {
+          "metodo": "MOTOR",
+          "productos": 2383,
+          "mae": 21.98314406275316,
+          "mape": 178.6705332358599,
+          "productosMape": 2128,
+          "wape": 72.80482527484118,
+          "mase": 0.930787217967729,
+          "maseMediana": 0.568893510985426,
+          "productosMase": 2383,
+          "sesgo": -2.73923663740526
+        },
+        {
+          "metodo": "MOTOR",
+          "productos": 2383,
+          "mae": 22.48871464380769,
+          "mape": 179.5514321151017,
+          "productosMape": 2119,
+          "wape": 73.6314128689063,
+          "mase": 0.9564001776627026,
+          "maseMediana": 0.57749583858822,
+          "productosMase": 2383,
+          "sesgo": -3.3152356457422205
+        }
+      ],
+      "todos": {
+        "metodo": "MOTOR",
+        "productos": 2383,
+        "mae": 21.733346826063645,
+        "mape": 175.56687573153232,
+        "productosMape": 2150,
+        "wape": 71.88590286862284,
+        "mase": 0.9172321127807648,
+        "maseMediana": 0.5737841214329261,
+        "productosMase": 2383,
+        "sesgo": -2.607175618658168
+      }
+    },
+    "PROMEDIO_MOVIL": {
+      "h1": {
+        "metodo": "PROMEDIO_MOVIL",
+        "productos": 2383,
+        "mae": 21.59639863563492,
+        "mape": 172.88662560033745,
+        "productosMape": 2150,
+        "wape": 71.67349797024897,
+        "mase": 0.9361569018521868,
+        "maseMediana": 0.5691151423155314,
+        "productosMase": 2383,
+        "sesgo": -1.38438808009727
+      },
+      "porHorizonte": [
+        {
+          "metodo": "PROMEDIO_MOVIL",
+          "productos": 2383,
+          "mae": 21.59639863563492,
+          "mape": 172.88662560033745,
+          "productosMape": 2150,
+          "wape": 71.67349797024897,
+          "mase": 0.9361569018521868,
+          "maseMediana": 0.5691151423155314,
+          "productosMase": 2383,
+          "sesgo": -1.38438808009727
+        },
+        {
+          "metodo": "PROMEDIO_MOVIL",
+          "productos": 2383,
+          "mae": 21.9547664008952,
+          "mape": 175.62791592484012,
+          "productosMape": 2138,
+          "wape": 72.96084514385561,
+          "mase": 0.9523232857725431,
+          "maseMediana": 0.5732299270072995,
+          "productosMase": 2383,
+          "sesgo": -1.7330794516715617
+        },
+        {
+          "metodo": "PROMEDIO_MOVIL",
+          "productos": 2383,
+          "mae": 22.43602033501188,
+          "mape": 178.88322581629498,
+          "productosMape": 2128,
+          "wape": 74.30468251904672,
+          "mase": 0.9805597401429046,
+          "maseMediana": 0.5850962037469511,
+          "productosMase": 2383,
+          "sesgo": -2.1741873863477417
+        },
+        {
+          "metodo": "PROMEDIO_MOVIL",
+          "productos": 2383,
+          "mae": 22.877204625760985,
+          "mape": 179.2745360211792,
+          "productosMape": 2119,
+          "wape": 74.9033871328733,
+          "mase": 1.004336599691166,
+          "maseMediana": 0.5902503293807642,
+          "productosMase": 2383,
+          "sesgo": -2.8070808018147893
+        }
+      ],
+      "todos": {
+        "metodo": "PROMEDIO_MOVIL",
+        "productos": 2383,
+        "mae": 22.194037948792595,
+        "mape": 176.72016237326602,
+        "productosMape": 2150,
+        "wape": 73.40969934442245,
+        "mase": 0.9671565015183377,
+        "maseMediana": 0.580627378069872,
+        "productosMase": 2383,
+        "sesgo": -2.000657470289829
+      }
+    },
+    "SES": {
+      "h1": {
+        "metodo": "SES",
+        "productos": 2383,
+        "mae": 21.83851142253722,
+        "mape": 187.00999526493817,
+        "productosMape": 2150,
+        "wape": 72.47701482661904,
+        "mase": 0.926717609282981,
+        "maseMediana": 0.575181390597721,
+        "productosMase": 2383,
+        "sesgo": -0.30607739511413534
+      },
+      "porHorizonte": [
+        {
+          "metodo": "SES",
+          "productos": 2383,
+          "mae": 21.83851142253722,
+          "mape": 187.00999526493817,
+          "productosMape": 2150,
+          "wape": 72.47701482661904,
+          "mase": 0.926717609282981,
+          "maseMediana": 0.575181390597721,
+          "productosMase": 2383,
+          "sesgo": -0.30607739511413534
+        },
+        {
+          "metodo": "SES",
+          "productos": 2383,
+          "mae": 22.25364115587838,
+          "mape": 191.56656303226796,
+          "productosMape": 2138,
+          "wape": 73.95407614971408,
+          "mase": 0.9421956296754367,
+          "maseMediana": 0.587477438140306,
+          "productosMase": 2383,
+          "sesgo": -0.5699642951167762
+        },
+        {
+          "metodo": "SES",
+          "productos": 2383,
+          "mae": 22.677181496287517,
+          "mape": 195.0090560403428,
+          "productosMape": 2128,
+          "wape": 75.10337155823218,
+          "mase": 0.9687721928492156,
+          "maseMediana": 0.5963908221947658,
+          "productosMase": 2383,
+          "sesgo": -1.0228263161379136
+        },
+        {
+          "metodo": "SES",
+          "productos": 2383,
+          "mae": 23.113638751115996,
+          "mape": 193.18120201532707,
+          "productosMape": 2119,
+          "wape": 75.6775077963292,
+          "mase": 0.9922959922979565,
+          "maseMediana": 0.5975762091979933,
+          "productosMase": 2383,
+          "sesgo": -1.6392634211414245
+        }
+      ],
+      "todos": {
+        "metodo": "SES",
+        "productos": 2383,
+        "mae": 22.449065031321442,
+        "mape": 191.2356662293974,
+        "productosMape": 2150,
+        "wape": 74.25323495954036,
+        "mase": 0.9563560105558944,
+        "maseMediana": 0.5914484905593578,
+        "productosMase": 2383,
+        "sesgo": -0.8618164278005069
+      }
+    },
+    "HOLT_AMORTIGUADO": {
+      "h1": {
+        "metodo": "HOLT_AMORTIGUADO",
+        "productos": 2383,
+        "mae": 21.47832134501558,
+        "mape": 178.78115015377563,
+        "productosMape": 2150,
+        "wape": 71.28162650166236,
+        "mase": 0.9231780641659101,
+        "maseMediana": 0.5661806129220298,
+        "productosMase": 2383,
+        "sesgo": -0.8114979140749803
+      },
+      "porHorizonte": [
+        {
+          "metodo": "HOLT_AMORTIGUADO",
+          "productos": 2383,
+          "mae": 21.47832134501558,
+          "mape": 178.78115015377563,
+          "productosMape": 2150,
+          "wape": 71.28162650166236,
+          "mase": 0.9231780641659101,
+          "maseMediana": 0.5661806129220298,
+          "productosMase": 2383,
+          "sesgo": -0.8114979140749803
+        },
+        {
+          "metodo": "HOLT_AMORTIGUADO",
+          "productos": 2383,
+          "mae": 21.909288344455632,
+          "mape": 184.0836593899845,
+          "productosMape": 2138,
+          "wape": 72.80971088113036,
+          "mase": 0.9446878570495502,
+          "maseMediana": 0.5766640645927285,
+          "productosMase": 2383,
+          "sesgo": -0.9796568912267216
+        },
+        {
+          "metodo": "HOLT_AMORTIGUADO",
+          "productos": 2383,
+          "mae": 22.37848757275944,
+          "mape": 187.2988059544968,
+          "productosMape": 2128,
+          "wape": 74.1141427722557,
+          "mase": 0.9750256354933119,
+          "maseMediana": 0.5828020108381295,
+          "productosMase": 2383,
+          "sesgo": -1.3488863499541608
+        },
+        {
+          "metodo": "HOLT_AMORTIGUADO",
+          "productos": 2383,
+          "mae": 22.894703476210733,
+          "mape": 185.71748259198947,
+          "productosMape": 2119,
+          "wape": 74.9606809845948,
+          "mase": 1.0049272723387312,
+          "maseMediana": 0.5865803487000876,
+          "productosMase": 2383,
+          "sesgo": -1.9062809939449286
+        }
+      ],
+      "todos": {
+        "metodo": "HOLT_AMORTIGUADO",
+        "productos": 2383,
+        "mae": 22.14112699266197,
+        "mape": 183.8789710253027,
+        "productosMape": 2150,
+        "wape": 73.23468939848452,
+        "mase": 0.96054865928758,
+        "maseMediana": 0.5826031687721194,
+        "productosMase": 2383,
+        "sesgo": -1.2429398296556222
+      }
+    },
+    "SBA": {
+      "h1": {
+        "metodo": "SBA",
+        "productos": 2383,
+        "mae": 23.151551094052124,
+        "mape": 204.66441424833232,
+        "productosMape": 2150,
+        "wape": 76.8346925959062,
+        "mase": 0.9854484629973731,
+        "maseMediana": 0.6519315706044333,
+        "productosMase": 2383,
+        "sesgo": -0.7816821778534434
+      },
+      "porHorizonte": [
+        {
+          "metodo": "SBA",
+          "productos": 2383,
+          "mae": 23.151551094052124,
+          "mape": 204.66441424833232,
+          "productosMape": 2150,
+          "wape": 76.8346925959062,
+          "mase": 0.9854484629973731,
+          "maseMediana": 0.6519315706044333,
+          "productosMase": 2383,
+          "sesgo": -0.7816821778534434
+        },
+        {
+          "metodo": "SBA",
+          "productos": 2383,
+          "mae": 23.52200154534631,
+          "mape": 208.79577368113394,
+          "productosMape": 2138,
+          "wape": 78.16913561665446,
+          "mase": 0.9975233449467679,
+          "maseMediana": 0.6588711921961969,
+          "productosMase": 2383,
+          "sesgo": -0.9843846147008717
+        },
+        {
+          "metodo": "SBA",
+          "productos": 2383,
+          "mae": 23.904742905535294,
+          "mape": 211.68590657042142,
+          "productosMape": 2128,
+          "wape": 79.16886799765325,
+          "mase": 1.0188004631048524,
+          "maseMediana": 0.662517864986098,
+          "productosMase": 2383,
+          "sesgo": -1.3340494400356486
+        },
+        {
+          "metodo": "SBA",
+          "productos": 2383,
+          "mae": 24.41748922317067,
+          "mape": 210.26611856629663,
+          "productosMape": 2119,
+          "wape": 79.94650911311241,
+          "mase": 1.0398059048245758,
+          "maseMediana": 0.6637278284500071,
+          "productosMase": 2383,
+          "sesgo": -1.8750294524520406
+        }
+      ],
+      "todos": {
+        "metodo": "SBA",
+        "productos": 2383,
+        "mae": 23.72761682596716,
+        "mape": 208.47466934281388,
+        "productosMape": 2150,
+        "wape": 78.48221316791857,
+        "mase": 1.0094539855824747,
+        "maseMediana": 0.6613124658633132,
+        "productosMase": 2383,
+        "sesgo": -1.2252675097853492
+      }
+    },
+    "TSB": {
+      "h1": {
+        "metodo": "TSB",
+        "productos": 2383,
+        "mae": 21.57132256790481,
+        "mape": 191.10778870277684,
+        "productosMape": 2150,
+        "wape": 71.59027624796761,
+        "mase": 0.9060231420269514,
+        "maseMediana": 0.583053381466466,
+        "productosMase": 2383,
+        "sesgo": -0.859240512782867
+      },
+      "porHorizonte": [
+        {
+          "metodo": "TSB",
+          "productos": 2383,
+          "mae": 21.57132256790481,
+          "mape": 191.10778870277684,
+          "productosMape": 2150,
+          "wape": 71.59027624796761,
+          "mase": 0.9060231420269514,
+          "maseMediana": 0.583053381466466,
+          "productosMase": 2383,
+          "sesgo": -0.859240512782867
+        },
+        {
+          "metodo": "TSB",
+          "productos": 2383,
+          "mae": 21.980887165873053,
+          "mape": 195.39237737442272,
+          "productosMape": 2138,
+          "wape": 73.04765058071617,
+          "mase": 0.922014542158166,
+          "maseMediana": 0.5864103264566954,
+          "productosMase": 2383,
+          "sesgo": -1.1007333935719992
+        },
+        {
+          "metodo": "TSB",
+          "productos": 2383,
+          "mae": 22.465862175921554,
+          "mape": 199.0891092284187,
+          "productosMape": 2128,
+          "wape": 74.40351415146075,
+          "mase": 0.9466526089671375,
+          "maseMediana": 0.5940601540451489,
+          "productosMase": 2383,
+          "sesgo": -1.4921689422614106
+        },
+        {
+          "metodo": "TSB",
+          "productos": 2383,
+          "mae": 22.953807736573488,
+          "mape": 198.03677483578232,
+          "productosMape": 2119,
+          "wape": 75.1541971666446,
+          "mase": 0.9694992915830856,
+          "maseMediana": 0.5982765184099035,
+          "productosMase": 2383,
+          "sesgo": -2.0677351766881786
+        }
+      ],
+      "todos": {
+        "metodo": "TSB",
+        "productos": 2383,
+        "mae": 22.219335061996482,
+        "mape": 195.34966331739298,
+        "productosMape": 2150,
+        "wape": 73.49337287327137,
+        "mase": 0.9349501180436453,
+        "maseMediana": 0.5915856828962516,
+        "productosMase": 2383,
+        "sesgo": -1.3594750188750677
+      }
+    },
+    "PM4": {
+      "h1": {
+        "metodo": "PM4",
+        "productos": 2383,
+        "mae": 21.94468833726071,
+        "mape": 171.25884170163053,
+        "productosMape": 2150,
+        "wape": 72.8293916747371,
+        "mase": 0.9292974755540789,
+        "maseMediana": 0.5634633734586025,
+        "productosMase": 2383,
+        "sesgo": -1.3387375318764305
+      },
+      "porHorizonte": [
+        {
+          "metodo": "PM4",
+          "productos": 2383,
+          "mae": 21.94468833726071,
+          "mape": 171.25884170163053,
+          "productosMape": 2150,
+          "wape": 72.8293916747371,
+          "mase": 0.9292974755540789,
+          "maseMediana": 0.5634633734586025,
+          "productosMase": 2383,
+          "sesgo": -1.3387375318764305
+        },
+        {
+          "metodo": "PM4",
+          "productos": 2383,
+          "mae": 22.274158623583777,
+          "mape": 175.43931612296393,
+          "productosMape": 2138,
+          "wape": 74.02226051372219,
+          "mase": 0.9484602143926073,
+          "maseMediana": 0.5709296482412061,
+          "productosMase": 2383,
+          "sesgo": -1.7109777591271504
+        },
+        {
+          "metodo": "PM4",
+          "productos": 2383,
+          "mae": 22.747359770597335,
+          "mape": 182.5785075710305,
+          "productosMape": 2128,
+          "wape": 75.33579131514381,
+          "mase": 0.975930047114338,
+          "maseMediana": 0.5825158420667804,
+          "productosMase": 2383,
+          "sesgo": -2.2284497831864605
+        },
+        {
+          "metodo": "PM4",
+          "productos": 2383,
+          "mae": 23.24941159298654,
+          "mape": 180.5810366253334,
+          "productosMape": 2119,
+          "wape": 76.12204837299103,
+          "mase": 1.0022958743682262,
+          "maseMediana": 0.5851239188612651,
+          "productosMase": 2383,
+          "sesgo": -2.929610100530934
+        }
+      ],
+      "todos": {
+        "metodo": "PM4",
+        "productos": 2383,
+        "mae": 22.53152003562648,
+        "mape": 177.0168250103167,
+        "productosMape": 2150,
+        "wape": 74.5259657302782,
+        "mase": 0.9627384282187171,
+        "maseMediana": 0.5782851602179333,
+        "productosMase": 2383,
+        "sesgo": -2.024953539955634
+      }
+    },
+    "PM8": {
+      "h1": {
+        "metodo": "PM8",
+        "productos": 2383,
+        "mae": 21.490386632880302,
+        "mape": 168.143059592082,
+        "productosMape": 2150,
+        "wape": 71.32166842716467,
+        "mase": 0.9244683384832435,
+        "maseMediana": 0.5558463742561164,
+        "productosMase": 2383,
+        "sesgo": -2.114890328932502
+      },
+      "porHorizonte": [
+        {
+          "metodo": "PM8",
+          "productos": 2383,
+          "mae": 21.490386632880302,
+          "mape": 168.143059592082,
+          "productosMape": 2150,
+          "wape": 71.32166842716467,
+          "mase": 0.9244683384832435,
+          "maseMediana": 0.5558463742561164,
+          "productosMase": 2383,
+          "sesgo": -2.114890328932502
+        },
+        {
+          "metodo": "PM8",
+          "productos": 2383,
+          "mae": 21.88631556861103,
+          "mape": 170.28629497201007,
+          "productosMape": 2138,
+          "wape": 72.73336695151006,
+          "mase": 0.9390288750038739,
+          "maseMediana": 0.5664095079232694,
+          "productosMase": 2383,
+          "sesgo": -2.3873143096936573
+        },
+        {
+          "metodo": "PM8",
+          "productos": 2383,
+          "mae": 22.3161193873269,
+          "mape": 173.4177991115073,
+          "productosMape": 2128,
+          "wape": 73.9075888402916,
+          "mase": 0.9633704513452391,
+          "maseMediana": 0.573470744680851,
+          "productosMase": 2383,
+          "sesgo": -2.78901769478249
+        },
+        {
+          "metodo": "PM8",
+          "productos": 2383,
+          "mae": 22.742138608622636,
+          "mape": 173.2544874379116,
+          "productosMape": 2119,
+          "wape": 74.46116080602536,
+          "mase": 0.9875179462626854,
+          "maseMediana": 0.5777789628825194,
+          "productosMase": 2383,
+          "sesgo": -3.442789961502676
+        }
+      ],
+      "todos": {
+        "metodo": "PM8",
+        "productos": 2383,
+        "mae": 22.087387703717745,
+        "mape": 171.1882636149484,
+        "productosMape": 2150,
+        "wape": 73.05693963282846,
+        "mase": 0.9525071660407003,
+        "maseMediana": 0.5699088145896656,
+        "productosMase": 2383,
+        "sesgo": -2.661128572284974
+      }
+    },
+    "PM12": {
+      "h1": {
+        "metodo": "PM12",
+        "productos": 2383,
+        "mae": 21.658377449239794,
+        "mape": 167.0433392071234,
+        "productosMape": 2150,
+        "wape": 71.87919144933393,
+        "mase": 0.9348006206728123,
+        "maseMediana": 0.5651992147738839,
+        "productosMase": 2383,
+        "sesgo": -2.635926756835274
+      },
+      "porHorizonte": [
+        {
+          "metodo": "PM12",
+          "productos": 2383,
+          "mae": 21.658377449239794,
+          "mape": 167.0433392071234,
+          "productosMape": 2150,
+          "wape": 71.87919144933393,
+          "mase": 0.9348006206728123,
+          "maseMediana": 0.5651992147738839,
+          "productosMase": 2383,
+          "sesgo": -2.635926756835274
+        },
+        {
+          "metodo": "PM12",
+          "productos": 2383,
+          "mae": 21.969900685410508,
+          "mape": 169.1069916233655,
+          "productosMape": 2138,
+          "wape": 73.01113992580301,
+          "mase": 0.9476316682883907,
+          "maseMediana": 0.5798242402050531,
+          "productosMase": 2383,
+          "sesgo": -2.8656539376136556
+        },
+        {
+          "metodo": "PM12",
+          "productos": 2383,
+          "mae": 22.412304168415144,
+          "mape": 172.8551855233369,
+          "productosMape": 2128,
+          "wape": 74.2261381870632,
+          "mase": 0.9713840220549672,
+          "maseMediana": 0.5842851099830795,
+          "productosMase": 2383,
+          "sesgo": -3.2094756842448837
+        },
+        {
+          "metodo": "PM12",
+          "productos": 2383,
+          "mae": 22.935600600874526,
+          "mape": 175.6076504641392,
+          "productosMape": 2119,
+          "wape": 75.09458428315659,
+          "mase": 0.9945831462995351,
+          "maseMediana": 0.5902503293807642,
+          "productosMase": 2383,
+          "sesgo": -3.758701429813831
+        }
+      ],
+      "todos": {
+        "metodo": "PM12",
+        "productos": 2383,
+        "mae": 22.222239231403872,
+        "mape": 171.18625275566683,
+        "productosMape": 2150,
+        "wape": 73.50297879551862,
+        "mase": 0.9610636401929719,
+        "maseMediana": 0.5839237334277971,
+        "productosMase": 2383,
+        "sesgo": -3.0984999329148417
+      }
+    }
+  },
+  "porClase": [
+    {
+      "clase": "SUAVE",
+      "productos": 96,
+      "motor": {
+        "metodo": "MOTOR",
+        "productos": 96,
+        "mae": 70.40543953147228,
+        "mape": 130.27992332636663,
+        "productosMape": 95,
+        "wape": 48.61277772239834,
+        "mase": 0.799237414557385,
+        "maseMediana": 0.7037553900899429,
+        "productosMase": 96,
+        "sesgo": -9.698193335119203
+      },
+      "base": {
+        "metodo": "PROMEDIO_MOVIL",
+        "productos": 96,
+        "mae": 71.82557397959184,
+        "mape": 133.27744843527918,
+        "productosMape": 95,
+        "wape": 49.59333662128111,
+        "mase": 0.8186805182040996,
+        "maseMediana": 0.7168285857162151,
+        "productosMase": 96,
+        "sesgo": -5.637356505102044
+      }
+    },
+    {
+      "clase": "ERRATICA",
+      "productos": 889,
+      "motor": {
+        "metodo": "MOTOR",
+        "productos": 889,
+        "mae": 34.927494310826624,
+        "mape": 220.40245159705356,
+        "productosMape": 856,
+        "wape": 70.7233921940402,
+        "mase": 0.6945835896144714,
+        "maseMediana": 0.5605548369271703,
+        "productosMase": 889,
+        "sesgo": -3.9330555159837073
+      },
+      "base": {
+        "metodo": "PROMEDIO_MOVIL",
+        "productos": 889,
+        "mae": 35.71281364064187,
+        "mape": 215.17256375009975,
+        "productosMape": 856,
+        "wape": 72.31355627697828,
+        "mase": 0.7112047444099232,
+        "maseMediana": 0.5652424832879025,
+        "productosMase": 889,
+        "sesgo": -2.9052525959765227
+      }
+    },
+    {
+      "clase": "INTERMITENTE",
+      "productos": 190,
+      "motor": {
+        "metodo": "MOTOR",
+        "productos": 190,
+        "mae": 4.2837447072205945,
+        "mape": 85.46663183356112,
+        "productosMape": 166,
+        "wape": 85.39239299465576,
+        "mase": 1.4750299555937383,
+        "maseMediana": 0.8181370897790169,
+        "productosMase": 190,
+        "sesgo": -0.35056329936442326
+      },
+      "base": {
+        "metodo": "PROMEDIO_MOVIL",
+        "productos": 190,
+        "mae": 4.343705245255999,
+        "mape": 86.84096694785013,
+        "productosMape": 166,
+        "wape": 86.58764952323749,
+        "mase": 1.7587766251267352,
+        "maseMediana": 0.8732428187221738,
+        "productosMase": 190,
+        "sesgo": -0.1831610275689227
+      }
+    },
+    {
+      "clase": "IRREGULAR",
+      "productos": 1208,
+      "motor": {
+        "metodo": "MOTOR",
+        "productos": 1208,
+        "mae": 10.899991187741419,
+        "mape": 157.05733848532492,
+        "productosMape": 1033,
+        "wape": 99.11640300621609,
+        "mase": 1.0027291640968354,
+        "maseMediana": 0.5089922889123153,
+        "productosMase": 1208,
+        "sesgo": -1.422830760349513
+      },
+      "base": {
+        "metodo": "PROMEDIO_MOVIL",
+        "productos": 1208,
+        "mae": 11.108561263909515,
+        "mape": 163.2949432891989,
+        "productosMape": 1033,
+        "wape": 101.01298396380174,
+        "mase": 1.042807977496772,
+        "maseMediana": 0.5395081109366823,
+        "productosMase": 1208,
+        "sesgo": -1.3317966673424328
+      }
+    }
+  ],
+  "comparaciones": [
+    {
+      "metrica": "MAE",
+      "gana": 1293,
+      "empata": 8,
+      "pierde": 1082,
+      "prueba": {
+        "n": 2375,
+        "ceros": 8,
+        "wMas": 1240424,
+        "wMenos": 1581076,
+        "z": -5.09611274929008,
+        "p": 3.466986821876467e-7,
+        "r": 0.1045700272111356,
+        "medianaDiferencias": -0.0243650903752
+      }
+    },
+    {
+      "metrica": "MASE",
+      "gana": 1293,
+      "empata": 8,
+      "pierde": 1082,
+      "prueba": {
+        "n": 2375,
+        "ceros": 8,
+        "wMas": 1192435,
+        "wMenos": 1629065,
+        "z": -6.531932028065449,
+        "p": 6.492661633471738e-11,
+        "r": 0.13403241716173656,
+        "medianaDiferencias": -0.00377409794883
+      }
+    }
+  ],
+  "elecciones": {
+    "ERRATICA": {
+      "SES": 4557,
+      "TSB": 3663,
+      "SBA": 7400,
+      "HOLT_AMORTIGUADO": 7494
+    },
+    "IRREGULAR": {
+      "HOLT_AMORTIGUADO": 12633,
+      "SES": 6245,
+      "SBA": 6448,
+      "TSB": 6082
+    },
+    "INTERMITENTE": {
+      "HOLT_AMORTIGUADO": 2007,
+      "SES": 898,
+      "TSB": 725,
+      "SBA": 1310
+    },
+    "SUAVE": {
+      "SBA": 924,
+      "TSB": 435,
+      "SES": 553,
+      "HOLT_AMORTIGUADO": 584
+    }
+  },
+  "inventario": {
+    "MUESTRA": [
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 80,
+        "tasaServicio": 0.822351218358103,
+        "semanasConFaltante": 0.0849284999515801,
+        "valorInventario": 302269.4457734048,
+        "unidadesInventario": 168689.8520617606
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 80,
+        "tasaServicio": 0.8348351813661348,
+        "semanasConFaltante": 0.07689079699151037,
+        "valorInventario": 331921.0710419125,
+        "unidadesInventario": 182606.8547085043
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 85,
+        "tasaServicio": 0.8445905726817095,
+        "semanasConFaltante": 0.07172600794086316,
+        "valorInventario": 353250.14125704713,
+        "unidadesInventario": 197463.35416616272
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 85,
+        "tasaServicio": 0.8564311132089555,
+        "semanasConFaltante": 0.06404338422802544,
+        "valorInventario": 387414.4922385537,
+        "unidadesInventario": 213682.32647452058
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 90,
+        "tasaServicio": 0.8676123787388662,
+        "semanasConFaltante": 0.05939507408244295,
+        "valorInventario": 418621.7957764124,
+        "unidadesInventario": 234371.1390999388
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 90,
+        "tasaServicio": 0.8786998255414773,
+        "semanasConFaltante": 0.05282610800865102,
+        "valorInventario": 458502.251906717,
+        "unidadesInventario": 253525.14930617544
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 95,
+        "tasaServicio": 0.8945148865856344,
+        "semanasConFaltante": 0.04562768326931147,
+        "valorInventario": 517380.504219323,
+        "unidadesInventario": 290134.27955835924
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 95,
+        "tasaServicio": 0.9042454787675828,
+        "semanasConFaltante": 0.03976887568998354,
+        "valorInventario": 565769.7928244366,
+        "unidadesInventario": 313703.85750045936
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 97.5,
+        "tasaServicio": 0.912419858763456,
+        "semanasConFaltante": 0.036589302430678844,
+        "valorInventario": 604435.6242192144,
+        "unidadesInventario": 339298.6920810818
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 97.5,
+        "tasaServicio": 0.9209181468089364,
+        "semanasConFaltante": 0.03210239194292908,
+        "valorInventario": 660247.8564838773,
+        "unidadesInventario": 366718.27350932226
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 98,
+        "tasaServicio": 0.9169998409665956,
+        "semanasConFaltante": 0.034555666741986506,
+        "valorInventario": 630536.7756324904,
+        "unidadesInventario": 354040.4908108046
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 98,
+        "tasaServicio": 0.92504840287695,
+        "semanasConFaltante": 0.029923496562187287,
+        "valorInventario": 688555.7641957385,
+        "unidadesInventario": 382620.4970695576
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 99,
+        "tasaServicio": 0.9284480518923676,
+        "semanasConFaltante": 0.029003518512540752,
+        "valorInventario": 706831.4054458729,
+        "unidadesInventario": 397162.5784486794
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 99,
+        "tasaServicio": 0.935453291374736,
+        "semanasConFaltante": 0.02517834662190516,
+        "valorInventario": 771217.157173168,
+        "unidadesInventario": 429088.2156359576
+      }
+    ],
+    "MAYOR": [
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 80,
+        "tasaServicio": 0.8339461684599002,
+        "semanasConFaltante": 0.07989283062719907,
+        "valorInventario": 331407.82956692035,
+        "unidadesInventario": 183803.73095903685
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 80,
+        "tasaServicio": 0.844398056118134,
+        "semanasConFaltante": 0.07321088479292424,
+        "valorInventario": 361332.8859219879,
+        "unidadesInventario": 197671.8856199242
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 85,
+        "tasaServicio": 0.8571002672207065,
+        "semanasConFaltante": 0.06633525936925014,
+        "valorInventario": 389907.1701055513,
+        "unidadesInventario": 216540.3593511171
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 85,
+        "tasaServicio": 0.8668350518571573,
+        "semanasConFaltante": 0.059895413021724395,
+        "valorInventario": 424108.3465030627,
+        "unidadesInventario": 232581.3465650697
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 90,
+        "tasaServicio": 0.8808097485817628,
+        "semanasConFaltante": 0.053810645921430644,
+        "valorInventario": 465118.9929535287,
+        "unidadesInventario": 258623.06818201172
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 90,
+        "tasaServicio": 0.889817920581056,
+        "semanasConFaltante": 0.04856515704186707,
+        "valorInventario": 504657.922285567,
+        "unidadesInventario": 277365.84955140576
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 95,
+        "tasaServicio": 0.9082183154673233,
+        "semanasConFaltante": 0.039978695245166083,
+        "valorInventario": 578737.1101373126,
+        "unidadesInventario": 322262.2945832387
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 95,
+        "tasaServicio": 0.915496792436139,
+        "semanasConFaltante": 0.03565318441524904,
+        "valorInventario": 626485.5133186433,
+        "unidadesInventario": 345087.1838548847
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 97.5,
+        "tasaServicio": 0.9259207179726998,
+        "semanasConFaltante": 0.031117854030149456,
+        "valorInventario": 679158.9504912504,
+        "unidadesInventario": 378466.72521578835
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 97.5,
+        "tasaServicio": 0.9317202799377751,
+        "semanasConFaltante": 0.027841440976145132,
+        "valorInventario": 733984.2649773047,
+        "unidadesInventario": 404805.3210010705
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 98,
+        "tasaServicio": 0.9303030404851821,
+        "semanasConFaltante": 0.029181058136156752,
+        "valorInventario": 709309.0388662536,
+        "unidadesInventario": 395343.7528498667
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 98,
+        "tasaServicio": 0.9355628101805668,
+        "semanasConFaltante": 0.02554956583492043,
+        "valorInventario": 766260.6662294966,
+        "unidadesInventario": 422736.838475681
+      },
+      {
+        "metodo": "MOTOR",
+        "nivelServicio": 99,
+        "tasaServicio": 0.9410666547097838,
+        "semanasConFaltante": 0.02408082894864263,
+        "valorInventario": 797548.7778751241,
+        "unidadesInventario": 444726.2456305211
+      },
+      {
+        "metodo": "PROMEDIO_MOVIL",
+        "nivelServicio": 99,
+        "tasaServicio": 0.945315460565457,
+        "semanasConFaltante": 0.021030375415604118,
+        "valorInventario": 860543.1326958372,
+        "unidadesInventario": 475122.35751973744
+      }
+    ]
+  },
+  "igualServicio": [
+    {
+      "nivelServicio": 90,
+      "servicio": 0.8676123787388662,
+      "inventarioMotor": 418621.7957764124,
+      "inventarioBase": 423108.1194634827
+    },
+    {
+      "nivelServicio": 95,
+      "servicio": 0.8945148865856344,
+      "inventarioMotor": 517380.504219323,
+      "inventarioBase": 524910.5246823269
+    },
+    {
+      "nivelServicio": 98,
+      "servicio": 0.9169998409665956,
+      "inventarioMotor": 630536.7756324904,
+      "inventarioBase": 638044.214697714
+    },
+    {
+      "nivelServicio": 99,
+      "servicio": 0.9284480518923676,
+      "inventarioMotor": 706831.4054458729,
+      "inventarioBase": 715564.1961754333
+    }
+  ]
+}
